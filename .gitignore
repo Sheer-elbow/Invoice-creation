@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+templates/payment_voucher_template.xlsx
